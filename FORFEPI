@@ -1,0 +1,23 @@
+﻿
+---
+
+# 3) Adapter ça à FEPI (sans casser ton pipeline)
+Le but : **tu ne touches pas** à `train.py`, `evaluate.py`, `drift.py`, `retrain.py` (ou presque).
+Tu changes juste **3 couches** : ingestion, validation, features.
+
+## 3.1 Contrat FEPI (ce que FEPI doit produire)
+Ton ingestion FEPI doit produire des CSV avec :
+- `data/train.csv`
+- `data/test.csv`
+- `data/reference.csv`
+- `data/current.csv`
+
+Et **une colonne cible unique** (ex: `target`).
+
+✅ Titanic utilise `survived`. Pour FEPI, on va rendre ça configurable.
+
+### Change dans `src/features/build.py`
+En haut, remplace :
+
+```python
+TARGET_COL = "survived"

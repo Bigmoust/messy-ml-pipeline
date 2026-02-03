@@ -1,0 +1,9 @@
+﻿(.venv) PS C:\Users\bigmo\PycharmProjects\messy-ml-pipeline> python -m src.pipelines.retrain --config configs/config.yaml
+[STEP] drift check
+[OK] Wrote drift report: artifacts/drift_report.json
+{
+  "features_over_threshold": 1,
+  "retrain_triggered": false
+}
+[OK] No retrain needed (drift below thresholds).
+(.venv) PS C:\Users\bigmo\PycharmProjects\messy-ml-pipeline>

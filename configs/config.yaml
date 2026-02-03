@@ -1,0 +1,28 @@
+﻿paths:
+  raw: data/raw.csv
+  train: data/train.csv
+  test: data/test.csv
+  reference: data/reference.csv
+  current: data/current.csv
+
+data:
+  test_size: 0.2
+  random_state: 42
+
+artifacts:
+  metrics: artifacts/metrics.json
+  predictions: artifacts/predictions.csv
+  drift_report: artifacts/drift_report.json
+
+ml:
+  task: classification
+  target_col: survived
+
+features:
+  num_cols: [age, sibsp, parch, fare, pclass]
+  cat_cols: [sex, embarked]
+
+monitoring:
+  drift_cols: [age, fare, sibsp, parch, pclass]
+  psi_threshold: 0.2
+  min_features_over_threshold: 2

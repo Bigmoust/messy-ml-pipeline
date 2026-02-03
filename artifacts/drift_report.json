@@ -1,0 +1,34 @@
+{
+  "features": {
+    "age": {
+      "psi": 0.1577406965400996
+    },
+    "fare": {
+      "psi": 1.6592136027802165
+    },
+    "sibsp": {
+      "psi": 0.0013361170547360177
+    },
+    "parch": {
+      "psi": 0.012655504301279026
+    },
+    "pclass": {
+      "psi": 0.04661333766681912
+    }
+  },
+  "thresholds": {
+    "drift_cols": [
+      "age",
+      "fare",
+      "sibsp",
+      "parch",
+      "pclass"
+    ],
+    "psi_threshold": 0.2,
+    "min_features_over_threshold": 2
+  },
+  "decision": {
+    "features_over_threshold": 1,
+    "retrain_triggered": false
+  }
+}
