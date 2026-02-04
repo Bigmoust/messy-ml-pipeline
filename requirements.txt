@@ -4,3 +4,6 @@ scikit-learn==1.5.1
 pyyaml==6.0.2
 pandera==0.20.3
 joblib==1.4.2
+fastapi==0.115.8
+uvicorn==0.30.6
+python-multipart==0.0.9

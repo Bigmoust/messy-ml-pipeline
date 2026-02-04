@@ -26,3 +26,7 @@ monitoring:
   drift_cols: [age, fare, sibsp, parch, pclass]
   psi_threshold: 0.2
   min_features_over_threshold: 2
+
+data_source:
+  name: titanic   # ou fepi
+  input_path: ""  # pour FEPI: chemin vers ton CSV / export (optionnel)
